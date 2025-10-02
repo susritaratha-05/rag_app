@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Ignore local databases / outputs
+*.sqlite
+*.db
+*.csv
+*.json
+*requirements.txt

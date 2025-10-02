@@ -1,0 +1,33 @@
+# Flask
+flask
+flask-sqlalchemy
+flask-cors
+
+# Environment & Requests
+python-dotenv
+requests
+jsonify
+
+# LangChain core & integrations
+langchain>=0.1.16
+langchain-openai
+langchain-community
+langchain-experimental
+langchain-pinecone
+langchain-ollama
+
+# Pinecone
+pinecone  # not just 'pinecone'  
+
+# LangGraph
+langgraph
+langgraph-prebuilt
+langgraph-checkpoint
+
+# PDF support
+pypdf
+pymupdf
+
+# Vector databases
+pymongo
+chromadb
