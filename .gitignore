@@ -1,21 +1,6 @@
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# Virtual environment
 venv/
-
-# Environment files
-.env
-
-# Logs
+__pycache__/
+etl/data/*.pdf
+*.pyc
 *.log
-
-# Ignore local databases / outputs
-*.sqlite
-*.db
-*.csv
-*.json
-*requirements.txt
+# Created by venv; see https://docs.python.org/3/library/venv.html
